@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useRef } from "react";
+import Link from "next/link";
 import HeroIsometricScene from "@/components/illustrations/HeroIsometricScene";
 
 export default function LtechHero() {
@@ -203,9 +204,9 @@ export default function LtechHero() {
           </p>
 
           <div className="ltech-hero-actions">
-            <a
+            <Link
               ref={buttonRef}
-              href="#about"
+              href="/about"
               className="ltech-explore-button"
               onMouseMove={handleMouseMove}
               onMouseLeave={handleMouseLeave}
@@ -213,7 +214,7 @@ export default function LtechHero() {
             >
               <span className="ltech-explore-button-text">Explore</span>
               <span className="ltech-explore-button-wipe" aria-hidden="true" />
-            </a>
+            </Link>
           </div>
         </div>
 

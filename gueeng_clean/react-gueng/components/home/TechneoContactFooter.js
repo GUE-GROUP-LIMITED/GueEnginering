@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import AppIcon from "@/components/ui/AppIcon";
 import ContactForm from "@/components/contact/ContactForm";
 
@@ -159,11 +160,12 @@ export default function TechneoContactFooter() {
             <div>
               <p className="techneo-footer-heading">Company</p>
               <div className="techneo-footer-links">
-                <a href="#top">Home</a>
-                <a href="#about">About</a>
-                <a href="#services">Services</a>
-                <a href="#history">History</a>
-                <a href="#contact">Contact</a>
+                <Link href="/">Home</Link>
+                <Link href="/about">About</Link>
+                <Link href="/services">Services</Link>
+                <Link href="/projects">Projects</Link>
+                <Link href="/team">Team</Link>
+                <Link href="/contact">Contact</Link>
               </div>
             </div>
 
@@ -190,7 +192,7 @@ export default function TechneoContactFooter() {
               <div className="techneo-footer-links">
                 <a href="mailto:hello@gueengineering.com">hello@gueengineering.com</a>
                 <a href="tel:+2349041157068">+234 904 115 7068</a>
-                <a href="#contact">Start a Project</a>
+                <Link href="/contact">Start a Project</Link>
               </div>
             </div>
           </div>
