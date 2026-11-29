@@ -5,11 +5,12 @@ import Link from "next/link";
 import AppIcon from "@/components/ui/AppIcon";
 
 const navLinks = [
-  { href: "#top", label: "Home" },
-  { href: "#about", label: "About" },
-  { href: "#services", label: "Services" },
-  { href: "#history", label: "History" },
-  { href: "#contact", label: "Contact" },
+  { href: "/", label: "Home" },
+  { href: "/about", label: "About" },
+  { href: "/services", label: "Services" },
+  { href: "/projects", label: "Projects" },
+  { href: "/team", label: "Team" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export default function LtechNav() {
@@ -118,7 +119,7 @@ export default function LtechNav() {
 
       <div className="ltech-nav-inner">
         {/* Company Logo in Nav (Requirement 6) */}
-        <Link href="#top" className="ltech-logo">
+        <Link href="/" className="ltech-logo">
           <div className="ltech-logo-mark">
             <img
               src="/brand/logo.png"
@@ -134,11 +135,11 @@ export default function LtechNav() {
         {/* Desktop Navigation Links */}
         <nav className="ltech-nav-links" aria-label="Main Navigation">
           {navLinks.map((item) => (
-            <a key={item.label} href={item.href} className="ltech-nav-link">
+            <Link key={item.label} href={item.href} className="ltech-nav-link">
               <span className="ltech-nav-label" data-text={item.label}>
                 {item.label}
               </span>
-            </a>
+            </Link>
           ))}
           <a
             href="https://www.guegroup.com"
@@ -169,14 +170,14 @@ export default function LtechNav() {
       {mobileOpen && (
         <div className="ltech-mobile-drawer">
           {navLinks.map((item) => (
-            <a
+            <Link
               key={item.label}
               href={item.href}
               className="ltech-mobile-link"
               onClick={() => setMobileOpen(false)}
             >
               {item.label}
-            </a>
+            </Link>
           ))}
           <a
             href="https://www.guegroup.com"
@@ -187,13 +188,13 @@ export default function LtechNav() {
           >
             Gue Group ↗
           </a>
-          <a
-            href="#contact"
+          <Link
+            href="/contact"
             className="ltech-mobile-cta"
             onClick={() => setMobileOpen(false)}
           >
             Start a Project
-          </a>
+          </Link>
         </div>
       )}
     </header>
